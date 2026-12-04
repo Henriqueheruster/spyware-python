@@ -1,4 +1,4 @@
-# 🔐 Monitoramento de Teclado e Captura de Tela com Python
+# 🔐 Programa de monitoramento remoto
 
 Projeto pessoal desenvolvido em Python com finalidade **didática e educacional**, explorando conceitos de monitoramento de eventos do teclado, captura de tela, manipulação de imagens, execução em segundo plano e comunicação via SMTP.
 

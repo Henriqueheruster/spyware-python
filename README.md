@@ -64,7 +64,7 @@ O projeto utiliza a extensão `.pyw`, que no Windows permite executar scripts Py
 
 **Observação:** a ausência da janela do console não significa que o processo seja invisível ao sistema operacional. Ele continua podendo ser identificado pelo Gerenciador de Tarefas.
 
-### 3. Captura de IP público
+### 6. Captura de IP público
 
 Utiliza a biblioteca `requests` para fazer comunicação com a API ipify : https://api.ipify.org
 - Captura o IP público da maquina alvo e envia junto ao email

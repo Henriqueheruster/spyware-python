@@ -11,6 +11,7 @@ O objetivo é colocar em prática conceitos de programação Python relacionados
 - Captura e tratamento de eventos do teclado.
 - Identificação de teclas especiais e teclado numérico.
 - Captura de tela utilizando Python.
+- Captura de IP público
 - Manipulação de imagens em memória.
 - Envio de mensagens e anexos por e-mail.
 - Execução de tarefas periódicas com `threading.Timer`.
@@ -27,6 +28,7 @@ O objetivo é colocar em prática conceitos de programação Python relacionados
 | `mss` | Captura de tela. |
 | `Pillow` | Manipulação e conversão de imagens. |
 | `io.BytesIO` | Manipulação de arquivos em memória. |
+| `requests` | Comunicação com a internet. |
 
 ## 🧠 Funcionamento
 
@@ -61,6 +63,11 @@ A biblioteca `threading.Timer` foi utilizada para estudar a execução periódic
 O projeto utiliza a extensão `.pyw`, que no Windows permite executar scripts Python sem abrir a janela tradicional do terminal.
 
 **Observação:** a ausência da janela do console não significa que o processo seja invisível ao sistema operacional. Ele continua podendo ser identificado pelo Gerenciador de Tarefas.
+
+### 3. Captura de IP público
+
+Utiliza a biblioteca `requests` para fazer comunicação com a API ipify : https://api.ipify.org
+- Captura o IP público da maquina alvo e envia junto ao email
 
 ## 📚 Conhecimentos Aplicados
 
